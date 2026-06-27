@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "mod_day_counter",
+	"version": "${version}",
+	"name": "Mod Day Counter",
+	"description": "Displays a Day Counter in the top-right position of the screen that tracks and counts skipped nights.",
+	"authors": [
+		"coderdiaz"
+	],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.coderdiaz.moddaycounter.ModDayCounter"
+		],
+		"client": [
+			"com.coderdiaz.moddaycounter.client.ModDayCounterClient"
+		]
+	},
+	"mixins": [
+		"mod_day_counter.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
